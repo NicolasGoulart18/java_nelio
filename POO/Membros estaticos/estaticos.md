@@ -10,9 +10,9 @@
   * **Exemplo:** `Math.sqrt(double)` — aqui `Math` é o nome da classe, e não de um objeto instanciado.
 * **Declaração de constantes:** Valores fixos compartilhados por toda a aplicação.
 
-## Classes Estáticas
-* Uma classe que possui **somente membros estáticos** pode ser definida como uma **classe estática**.
-* **Restrição:** Uma classe estática **não poderá ser instanciada**.
+## Classes Estáticas e Regras de Acesso
+* **Classe estática:** Uma classe que possui **somente membros estáticos** pode ser definida como uma classe estática, e **não poderá ser instanciada**.
+* **Chamada dentro de métodos estáticos:** Não é possível chamar diretamente um método que **não** é estático (membro de instância) dentro de um método `static`.
 
 ## Comparação: Membros Estáticos vs. Membros de Instância
 * **Membros de instância:** Dependem de um objeto criado para existir e ser acessado.

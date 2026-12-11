@@ -11,10 +11,12 @@ public class Program {
 
         System.out.print("Enter radius: ");
         double radius = sc.nextDouble();
-        double c = Calculator.circumference(radius);
-        double v = Calculator.volume(radius);
-        System.out.printf("Circumference: %.2f%n", c);
-        System.out.printf("Volume: %.2f%n", v);
+
+        double circumference = Calculator.circumference(radius);
+        double volume = Calculator.volume(radius);
+
+        System.out.printf("Circumference: %.2f%n", circumference);
+        System.out.printf("Volume: %.2f%n", volume);
         System.out.printf("PI value: %.2f%n", Calculator.PI);
 
         sc.close();

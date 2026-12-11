@@ -5,7 +5,6 @@ bin/
 target/
 
 # IDE metadata
-.vscode/
 .idea/
 *.iml
 

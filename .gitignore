@@ -1,0 +1,14 @@
+# Java build output
+*.class
+out/
+bin/
+target/
+
+# IDE metadata
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db

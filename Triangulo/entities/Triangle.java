@@ -1,5 +1,4 @@
-
-package entities;
+package Triangulo.entities;
 
 public class Triangle {
     public double a;

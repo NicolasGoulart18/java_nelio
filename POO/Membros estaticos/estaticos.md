@@ -1,19 +1,23 @@
 # Membros Estáticos
 
 ## Definição
-* **Membros de classe:** Também chamados de membros estáticos, em oposição aos membros de instância.
-* **Independência de objetos:** Fazem sentido independentemente de objetos e não precisam de uma instância para serem chamados.
-* **Forma de acesso:** São chamados diretamente a partir do próprio nome da classe (ex: `NomeDaClasse.Membro`).
 
-## Aplicações Comuns
-* **Classes utilitárias:** Agrupamento de métodos auxiliares que não dependem do estado de um objeto.
-  * **Exemplo:** `Math.sqrt(double)` — aqui `Math` é o nome da classe, e não de um objeto instanciado.
-* **Declaração de constantes:** Valores fixos compartilhados por toda a aplicação.
+- **Membros de classe:** também chamados de membros estáticos, em oposição aos membros de instância.
+- **Independência de objetos:** fazem sentido independentemente de objetos e não precisam de uma instância para serem chamados.
+- **Forma de acesso:** são chamados diretamente pelo nome da classe (ex.: `NomeDaClasse.membro`).
 
-## Classes Estáticas e Regras de Acesso
-* **Classe estática:** Uma classe que possui **somente membros estáticos** pode ser definida como uma classe estática, e **não poderá ser instanciada**.
-* **Chamada dentro de métodos estáticos:** Não é possível chamar diretamente um método que **não** é estático (membro de instância) dentro de um método `static`.
+## Aplicações comuns
 
-## Comparação: Membros Estáticos vs. Membros de Instância
-* **Membros de instância:** Dependem de um objeto criado para existir e ser acessado.
-  * **Exemplo (Triângulo):** Quando chamamos `x.area()` e `y.area()`, estamos acessando membros de instância, pois o cálculo depende dos dados específicos de cada objeto (`x` e `y`), diferentemente de uma classe estática.
+- **Classes utilitárias:** agrupam operações auxiliares que não dependem do estado de um objeto.
+  - Exemplo: `Math.sqrt(double)`.
+- **Constantes:** valores fixos compartilhados pela aplicação, normalmente declarados com `static final`.
+
+## Regras de acesso
+
+- Um método estático não pode acessar diretamente membros de instância, pois não possui uma referência implícita a um objeto.
+- Membros de instância dependem de um objeto criado para existir e ser acessados.
+- Uma classe de nível superior em Java não pode ser declarada como `static`; essa palavra pode ser usada em classes aninhadas.
+
+## Comparação
+
+No exemplo de triângulos, `x.area()` e `y.area()` são chamadas de instância: o cálculo depende dos dados de cada objeto. Já uma constante como `Calculator.PI` pode ser acessada diretamente pela classe.

@@ -1,6 +1,9 @@
 package CalculatorStatic.application;
-mport java.util.Locale;
+
+import java.util.Locale;
 import java.util.Scanner;
+import CalculatorStatic.util.Calculator;
+
 public class Program {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
@@ -12,8 +15,7 @@ public class Program {
         double v = Calculator.volume(radius);
         System.out.printf("Circumference: %.2f%n", c);
         System.out.printf("Volume: %.2f%n", v);
-        sout.printf("PI value: %.2f%n", Calculator.PI);
-
+        System.out.printf("PI value: %.2f%n", Calculator.PI);
 
         sc.close();
     }

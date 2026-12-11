@@ -2,18 +2,17 @@ package EX1Retangulo.entities;
 
 public class Retangulo {
     public double width;
-    public double heigth;
+    public double height;
 
-    public double area(){
-        return width*heigth;
+    public double area() {
+        return width * height;
     }
 
-    public double perimeter(){
-        return 2*(width+heigth);
+    public double perimeter() {
+        return 2 * (width + height);
     }
 
-    public double diagonal(){
-        return Math.sqrt(Math.pow(width,2)+Math.pow(heigth, 2));
+    public double diagonal() {
+        return Math.sqrt(Math.pow(width, 2) + Math.pow(height, 2));
     }
-
 }

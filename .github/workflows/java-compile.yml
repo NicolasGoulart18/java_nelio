@@ -1,0 +1,25 @@
+name: Java compile
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Compile all Java sources
+        run: |
+          mkdir -p out
+          find . -name '*.java' -print0 | xargs -0 javac -d out

@@ -1,7 +1,6 @@
+package Triangulo.application;
 
-package application;
-
-import entities.Triangle;
+import Triangulo.entities.Triangle;
 import java.util.Locale;
 import java.util.Scanner;
 

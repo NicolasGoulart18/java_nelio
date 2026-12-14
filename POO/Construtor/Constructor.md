@@ -15,3 +15,9 @@
 
 ## Sobrecarga
 * É possível especificar **mais de um construtor** na mesma classe, variando a lista de parâmetros (conceito de **sobrecarga**).
+
+    public Product(String name,double price,int quantity){
+        this.name=name;
+    }
+
+    quando eu uso this.name, eu me referencio ao atributo do objeto, mas se eu faço this.name=name mas sem o this, ele referencia o parametro

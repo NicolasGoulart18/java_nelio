@@ -5,19 +5,19 @@ import java.util.Locale;
 public class Program {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
-        Scanner sc = new Scanner(System.in);
-        
-        Product product = new Product();
+        Scanner sc = new Scanner(System.in);        
         System.out.println("Enter the product data: ");
         System.out.print("Name: ");
-        product.name=sc.nextLine();
+        String name=sc.nextLine();
 
         System.out.print("Price: ");
-        product.price=sc.nextDouble();
+        double price=sc.nextDouble();
         
         System.out.print("Quantity in stock: ");
-        product.quantity=sc.nextInt();
+        int quantity=sc.nextInt();
         
+        Product product = new Product(name, price, quantity);
+
         System.out.println();
         
         System.out.println("Product data: "+product);

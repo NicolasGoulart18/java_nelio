@@ -47,7 +47,8 @@ public class Program {
         account.withdraw(withdrawValue);
         System.out.println();
         
-        
+        System.out.println("Update account data: ");
+        System.out.println(account);
 
 
         sc.close(); 

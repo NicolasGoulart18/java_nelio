@@ -1,20 +1,20 @@
 package EX5Encapsulamento.entities;
 public class Account{
     private int number;
-    private String name;
+    private String holder;
     private double balance;
     
     
-    public Account(int number, String name) {
+    public Account(int number, String holder) {
         this.number = number;
-        this.name = name;
+        this.holder = holder;
     }
 
 
-    public Account(int number, String name, double balance) {
+    public Account(int number, String holder, double initialDeposit) {
         this.number = number;
-        this.name = name;
-        this.balance = balance;
+        this.holder = holder;
+        deposit(initialDeposit);
     }
 
 
@@ -23,17 +23,25 @@ public class Account{
     }
     
 
-    public String getName() {
-        return name;
+    public String getHolder() {
+        return holder;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setHolder(String holder) {
+        this.holder = holder;
     }
 
     public double getBalance() {
         return balance;
     }
 
+
+    public void deposit(double amount) {
+        balance += amount;
+    }
+
+    public void withdraw(double amount) {
+        balance -= amount + 5.0;
+    }
 
 }

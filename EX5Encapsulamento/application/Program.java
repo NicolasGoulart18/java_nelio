@@ -34,7 +34,7 @@ public class Program {
 
         System.out.println();
 
-        System.out.println("Enter a deposite value: ");
+        System.out.print("Enter a deposite value: ");
         double depositValue=sc.nextDouble();
         account.deposit(depositValue);
         System.out.print("Update acccount data: ");  

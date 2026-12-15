@@ -22,7 +22,7 @@ Declaramos uma classe com a palavra-chave `class`. Dentro dela, definimos seus a
 public class Product {
     String name;
     double price;
-
+        
     double totalValueInStock(int quantity) {
         return price * quantity;
     }

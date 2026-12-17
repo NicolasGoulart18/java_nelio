@@ -18,7 +18,10 @@ public class Program {
         for (int i = 0; i < n; i++) {
             sum+=vect[i];
         }
-        
+
+        double avg=sum/n;
+
+    
 
         sc.close(); 
     }

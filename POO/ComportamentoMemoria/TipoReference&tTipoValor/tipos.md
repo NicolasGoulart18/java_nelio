@@ -6,7 +6,7 @@ Variáveis cujo tipo são classes não devem ser enxergadas como **caixas**, mas
 
 Quando você cria uma variável, ela vai para a **stack**. Quando você instancia o objeto, ele é guardado no **heap** em um endereço de memória. Logo em seguida, na **stack**, em vez de ficar vazia, a variável armazena esse endereço de memória.
 
-
+![Alocação na stack e no heap](image-1.png)
 
 ## Valor `null`
 
@@ -40,3 +40,15 @@ Na memória, o objeto é inicializado com:
 * `name`: `null`
 * `price`: `0.0`
 * `quantity`: `0`
+
+## Tipos referência vs. tipos valor
+
+| CLASSE | TIPO PRIMITIVO |
+| :--- | :--- |
+| Vantagem: usufrui de todos os recursos OO | Vantagem: é mais simples e mais performático |
+| Variáveis são ponteiros | Variáveis são caixas |
+| Objetos precisam ser instanciados usando `new`, ou apontar para um objeto já existente | Não instancia. Uma vez declarados, estão prontos para uso |
+| Aceita valor `null` | Não aceita valor `null` |
+| `Y = X;` ("Y passa a apontar para onde X aponta") | `Y = X;` ("Y recebe uma cópia de X") |
+| Objetos instanciados no heap | "Objetos" instanciados no stack |
+| Objetos não utilizados são desalocados em um momento próximo pelo *garbage collector* | "Objetos" são desalocados imediatamente quando seu escopo de execução é finalizado |

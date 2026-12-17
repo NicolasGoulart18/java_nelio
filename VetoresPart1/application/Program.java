@@ -14,7 +14,11 @@ public class Program {
             vect[i]=sc.nextDouble(); 
         }
 
-
+        double sum=0.0;
+        for (int i = 0; i < n; i++) {
+            sum+=vect[i];
+        }
+        
 
         sc.close(); 
     }

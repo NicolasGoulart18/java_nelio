@@ -20,7 +20,7 @@ public class Program {
         }
 
         double avg=sum/n;
-
+        System.out.println("AVERAGE HEIGHT: "+avg);
     
 
         sc.close(); 

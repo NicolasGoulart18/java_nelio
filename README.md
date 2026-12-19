@@ -1,6 +1,6 @@
 # Java Nelio
 
-Exercícios práticos de Java desenvolvidos durante o curso do Nelio Alves, com foco em lógica de programação, orientação a objetos e membros estáticos.
+Exercícios práticos e anotações de estudo desenvolvidos durante o curso de Java do Nelio Alves. O repositório aborda lógica de programação, vetores, orientação a objetos e membros estáticos.
 
 ## Organização
 
@@ -9,48 +9,35 @@ Cada diretório representa um exercício independente:
 - `Triangulo`: cálculo e comparação de áreas de triângulos.
 - `Estoque`: operações de entrada, saída e valor total de produtos.
 - `EX1Retangulo`: área, perímetro e diagonal de um retângulo.
-- `EX2Employee`: cálculo de salário líquido e aumento salarial.
+- `EX2Employee`: cálculo de salário e aumento salarial.
 - `EX3Nota`: cálculo de nota final e situação do aluno.
 - `EX4Static`: conversão de dólar para real com IOF.
-- `CalculatorStatic`: circunferência e volume usando membros estáticos.
-- `POO`: anotações de estudo.
+- `CalculatorStatic`: cálculo de circunferência e volume usando membros estáticos.
+- `VetoresPart1`: leitura de alturas em um vetor e cálculo da média.
+- `POO`: anotações de estudo sobre orientação a objetos.
 
 ## Requisitos
 
-JDK instalado (Java 17 ou superior recomendado). Confira com `java -version` e `javac -version`.
+- JDK 17 ou superior.
+- Visual Studio Code.
+- Extension Pack for Java (Microsoft).
 
-## Compilar todos os exercícios
+Certifique-se de que o JDK está configurado no VS Code antes de executar os exercícios.
 
-Na raiz do repositório:
+## Como executar pelo VS Code
 
-```bash
-mkdir -p out
-javac -d out $(find . -name "*.java")
-```
+1. Abra a pasta raiz do repositório no VS Code.
+2. Abra o arquivo `Program.java` do exercício que deseja executar.
+3. Aguarde a extensão Java concluir o carregamento do projeto.
+4. Clique em **Run**, acima do método `main`.
+5. Informe os dados solicitados no terminal integrado do VS Code.
 
-No Windows PowerShell:
+Cada exercício possui sua própria classe `Program`. Execute o arquivo correspondente ao conteúdo que deseja estudar.
 
-```powershell
-$files = Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName }
-javac -d out $files
-```
+## Compilação automática
 
-## Executar um exercício
+O GitHub Actions compila todos os arquivos Java usando o JDK 17 em cada push e pull request direcionado às branches `master` ou `main`. Isso ajuda a identificar erros de compilação sem alterar a estrutura independente dos exercícios.
 
-Execute a classe principal pelo nome completo do pacote:
+## Anotações de estudo
 
-```bash
-java -cp out Triangulo.application.Program
-java -cp out Estoque.application.Program
-java -cp out EX1Retangulo.application.Program
-java -cp out EX2Employee.application.Program
-java -cp out EX3Nota.application.Program
-java -cp out EX4Static.application.Program
-java -cp out CalculatorStatic.application.Program
-```
-
-Cada programa solicita os dados necessários no terminal. Escolha apenas uma classe principal por execução.
-
-## VS Code
-
-Abra a raiz do repositório no VS Code e instale o Extension Pack for Java. Certifique-se de que o JDK está configurado. Compilar a partir da raiz ajuda a manter a resolução dos pacotes consistente.
+O diretório `POO` contém arquivos Markdown com conceitos, exemplos em Java, situações práticas de uso e resumos para revisão. As anotações complementam os exercícios e ajudam a revisar os conteúdos durante o curso.

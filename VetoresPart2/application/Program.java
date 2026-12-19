@@ -1,5 +1,8 @@
 package VetoresPart2.application;
 import java.util.Scanner;
+
+import Estoque.entities.Product;
+
 import java.util.Locale;
 public class Program {
 
@@ -7,7 +10,18 @@ public class Program {
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
 
+        int n = sc.nextInt(); 
+        Product[] vect= new Product[n];
+        
+        for (int i = 0; i < n; i++) {
+            sc.nextInt();
+            String name=sc.nextLine();
+            double price=sc.nextDouble();
+            vect[i]=new Product(name, price);
+            
 
+
+        }
 
 
 

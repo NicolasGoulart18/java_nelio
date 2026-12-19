@@ -1,43 +1,43 @@
 # Java Nelio
 
-Practical Java exercises and study notes developed while following Nelio Alves's course. The repository covers programming logic, arrays, object-oriented programming, and static members.
+Exercícios práticos e anotações de estudo desenvolvidos durante o curso de Java do Nelio Alves. O repositório aborda lógica de programação, vetores, orientação a objetos e membros estáticos.
 
-## Repository structure
+## Organização
 
-Each directory contains an independent exercise:
+Cada diretório representa um exercício independente:
 
-- `Triangulo`: calculation and comparison of triangle areas.
-- `Estoque`: product stock operations, including additions, removals, and total value.
-- `EX1Retangulo`: rectangle area, perimeter, and diagonal.
-- `EX2Employee`: employee salary and raise calculations.
-- `EX3Nota`: final grade calculation and student status.
-- `EX4Static`: dollar-to-real conversion with IOF.
-- `CalculatorStatic`: circumference and volume calculations using static members.
-- `VetoresPart1`: reading heights into an array and calculating their average.
-- `POO`: object-oriented programming study notes.
+- `Triangulo`: cálculo e comparação de áreas de triângulos.
+- `Estoque`: operações de entrada, saída e valor total de produtos.
+- `EX1Retangulo`: área, perímetro e diagonal de um retângulo.
+- `EX2Employee`: cálculo de salário e aumento salarial.
+- `EX3Nota`: cálculo de nota final e situação do aluno.
+- `EX4Static`: conversão de dólar para real com IOF.
+- `CalculatorStatic`: cálculo de circunferência e volume usando membros estáticos.
+- `VetoresPart1`: leitura de alturas em um vetor e cálculo da média.
+- `POO`: anotações de estudo sobre orientação a objetos.
 
-## Requirements
+## Requisitos
 
-- JDK 17 or newer.
+- JDK 17 ou superior.
 - Visual Studio Code.
 - Extension Pack for Java (Microsoft).
 
-Check that the JDK is configured in VS Code before running an exercise.
+Certifique-se de que o JDK está configurado no VS Code antes de executar os exercícios.
 
-## Running an exercise in VS Code
+## Como executar pelo VS Code
 
-1. Open the repository root folder in VS Code.
-2. Open the `Program.java` file inside the exercise you want to run.
-3. Wait for the Java extension to finish loading the project.
-4. Click the **Run** action above the `main` method.
-5. Enter the requested data in the VS Code terminal.
+1. Abra a pasta raiz do repositório no VS Code.
+2. Abra o arquivo `Program.java` do exercício que deseja executar.
+3. Aguarde a extensão Java concluir o carregamento do projeto.
+4. Clique em **Run**, acima do método `main`.
+5. Informe os dados solicitados no terminal integrado do VS Code.
 
-Each exercise has its own `Program` class. Run the file belonging to the exercise you want to study.
+Cada exercício possui sua própria classe `Program`. Execute o arquivo correspondente ao conteúdo que deseja estudar.
 
-## Automatic compilation
+## Compilação automática
 
-GitHub Actions compiles all Java source files with JDK 17 on pushes and pull requests to `master` or `main`. This helps catch compilation errors without changing the independent structure of the exercises.
+O GitHub Actions compila todos os arquivos Java usando o JDK 17 em cada push e pull request direcionado às branches `master` ou `main`. Isso ajuda a identificar erros de compilação sem alterar a estrutura independente dos exercícios.
 
-## Study notes
+## Anotações de estudo
 
-The `POO` directory contains Markdown notes with concepts, Java examples, practical use cases, and revision summaries. These notes are intended to complement the exercises and support review while progressing through the course.
+O diretório `POO` contém arquivos Markdown com conceitos, exemplos em Java, situações práticas de uso e resumos para revisão. As anotações complementam os exercícios e ajudam a revisar os conteúdos durante o curso.

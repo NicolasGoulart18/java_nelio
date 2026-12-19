@@ -14,7 +14,7 @@ public class Program {
         Product[] vect= new Product[n];
         
         for (int i = 0; i < n; i++) {
-            sc.nextInt();
+            sc.nextLine();
             String name=sc.nextLine();
             double price=sc.nextDouble();
             vect[i]=new Product(name, price);
@@ -31,7 +31,7 @@ public class Program {
 
         double avg=sum/n;
 
-
+        System.out.printf("AVERAGE PRICE: %.2f%n",avg);
 
 
         sc.close();

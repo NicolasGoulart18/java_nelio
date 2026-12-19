@@ -29,6 +29,7 @@ public class Program {
             sum += vect[i].getPrice();  //  Nesse caso utilizo o.getPrice();Pq estamos acessando um constructo, porem queremos pegar o price
         }
 
+        double avg=sum/n;
 
 
 

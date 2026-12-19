@@ -24,6 +24,11 @@ public class Program {
         }
 
 
+        double sum=0.0;
+        for (int i = 0; i < n; i++) {
+            sum += vect[i].getPrice();  //  Nesse caso utilizo o.getPrice();Pq estamos acessando um constructo, porem queremos pegar o price
+        }
+
 
 
 

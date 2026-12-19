@@ -18,7 +18,7 @@ public class Program {
             String name=sc.nextLine();
             double price=sc.nextDouble();
             vect[i]=new Product(name, price);
-            
+
 
 
         }
@@ -26,5 +26,8 @@ public class Program {
 
 
 
+
+
+        sc.close();
     }
 }
